@@ -5,6 +5,7 @@ A skill that reviews a code change before merging. It finds bugs, security holes
 ## Example
 
 **Input:**
+
 ```python
 # login.py
 def get_user(db, name):
@@ -12,18 +13,18 @@ def get_user(db, name):
 ```
 
 **Output:**
-[paste the full output the skill gave in Codex here]
+
+[paste Codex's actual answer here, exactly as it was printed]
 
 ## Install
 
-1. Copy `pre-merge-review/SKILL.md` into a folder named `pre-merge-review`:
-   - Codex: `~/.agents/skills/pre-merge-review/SKILL.md`
+1. Copy `pre-merge-review/SKILL.md` into `~/.agents/skills/pre-merge-review/SKILL.md`.
 2. Restart Codex, then type `$pre-merge-review` followed by your code.
 
 ## Tests run
 
 | Test | Result |
 |---|---|
-| SQL injection in login code | Caught, Critical, "Do not merge" |
+| SQL injection in login code | Caught, Major, "Do not merge" |
 | Page numbers starting at 1 | Caught, fix and test suggested |
 | Safe cart total | Merge, no false alarms |
